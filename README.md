@@ -27,7 +27,7 @@ Wypełniajcie kartę na bieżąco. Pola 1–4 przygotowujecie na start, resztę 
 
 ### 3. Źródło tekstów
 *Skąd, ile i czy wolno pobrać?*
-
+Letterboxd, filmweb, imdb
 Rozpoznanie źródła: w Czacie Copilota polecenie `/zrodlo`, potem [karta źródła](prompts/karta_zrodla_szablon.md) do sprawdzenia. Jak pobrać: [przepisy](docs/przepisy/README.md) (plik, API, YouTube, scraping).
 
 | Źródło | Co z niego bierzemy | Ile tekstów | Regulamin / prawo sprawdzone? |
@@ -37,7 +37,7 @@ Rozpoznanie źródła: w Czacie Copilota polecenie `/zrodlo`, potem [karta źró
 
 ### 4. Jednostka analizy
 *Cały tekst czy fragment?*
-
+recenzja/komentarz
 [Np. scena, rozdział, akapit, komentarz, recenzja.]
 
 ### 5. Karta kodowa
