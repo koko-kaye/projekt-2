@@ -1,6 +1,6 @@
-# [Tytuł projektu]
+# [Analiza recenzji "Birdmana"]
 
-**Zespół:** [imię i nazwisko], [imię i nazwisko]
+**Zespół:** Konrad Jóźwiak, Kornel Wożniczka
 **Zajęcia:** Nowa humanistyka, kulturoznawstwo, studia magisterskie
 **Strona projektu:** [adres z GitHub Pages, np. https://nazwa-konta.github.io/nazwa-repozytorium/]
 
@@ -16,13 +16,14 @@
 Wypełniajcie kartę na bieżąco. Pola 1–4 przygotowujecie na start, resztę uzupełniacie w trakcie pracy.
 
 ### 1. Zjawisko i pytanie badawcze
-*O co pytam?*
-
+*Na co zwracają uwagę recenzujący film "Birdman"?*
+Jakie aspekty filmu są chwalone przez autorów recenzji?
+Na co narzekają autorzy recenzji?
 [Wpisz jedno główne pytanie badawcze i jedno lub dwa pytania pomocnicze.]
 
 ### 2. Pojęcie lub teoria
 *Co oświetli wynik?*
-
+Wynik oświetli to jakie gusta mają odbiorcy kina, jakie jest ich podejście do niekonwencjonalnych metafor filmowych
 [Np. horyzont oczekiwań, wspólnoty interpretacyjne, kapitał kulturowy, ramowanie, teoria adaptacji.]
 
 ### 3. Źródło tekstów
