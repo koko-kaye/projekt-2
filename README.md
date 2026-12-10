@@ -2,7 +2,7 @@
 
 **Zespół:** Konrad Jóźwiak, Kornel Woźniczka
 **Zajęcia:** Nowa humanistyka, kulturoznawstwo, studia magisterskie
-**Strona projektu:** [adres z GitHub Pages, np. https://nazwa-konta.github.io/nazwa-repozytorium/]
+**Strona projektu:** [adres z GitHub Pages, np. https://koko-kaye.github.io/projekt-2/
 
 > [!NOTE]
 > **Na laboratorium:** instrukcje krok po kroku są w [podręczniku laboratorium](docs/podrecznik/README.md).
