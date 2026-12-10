@@ -29,7 +29,7 @@ Wynik oświetli to jakie gusta mają odbiorcy kina, jakie jest ich podejście do
 
 ### 3. Źródło tekstów
 *Skąd, ile i czy wolno pobrać?*
-Letterboxd, filmweb, imdb
+filmweb
 Rozpoznanie źródła: w Czacie Copilota polecenie `/zrodlo`, potem [karta źródła](prompts/karta_zrodla_szablon.md) do sprawdzenia. Jak pobrać: [przepisy](docs/przepisy/README.md) (plik, API, YouTube, scraping).
 
 | Źródło | Co z niego bierzemy | Ile tekstów | Regulamin / prawo sprawdzone? |
