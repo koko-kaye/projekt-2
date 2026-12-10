@@ -19,6 +19,7 @@ Wypełniajcie kartę na bieżąco. Pola 1–4 przygotowujecie na start, resztę 
 *Na co zwracają uwagę recenzujący film "Birdman"?*
 Jakie aspekty filmu są chwalone przez autorów recenzji?
 Na co narzekają autorzy recenzji?
+
 [Wpisz jedno główne pytanie badawcze i jedno lub dwa pytania pomocnicze.]
 
 ### 2. Pojęcie lub teoria
